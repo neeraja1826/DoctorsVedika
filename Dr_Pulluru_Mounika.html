@@ -147,9 +147,9 @@
                     style="margin-top: -85px; transform: translateY(-30px);">
                     <div class="image-wrapper" style="max-width: 350px;">
                         <div class="image-bg-effect"></div>
-                        <img src="doctor templates/Dr_Pulluru_Mounika/assets/doctor-portrait.jpg"
+                        <img src="images/Dr_Pulluru_Mounika.png"
                             alt="Dr. Pulluru Mounika Portrait" class="doctor-portrait"
-                            style="width: 100%; height: 440px; object-fit: cover; object-position: center -30px; border-radius: 1.5rem; display: block;">
+                            style="width: 100%; height: 440px; object-fit: cover; object-position: center top; border-radius: 1.5rem; display: block;">
 
                         <!-- Floating Achievement Card -->
                         <div class="floating-badge-card card-reveal">
@@ -372,9 +372,8 @@
                     <div class="milestones-awards-grid">
 
                         <!-- Left Standalone Card: Academic Milestones -->
-                        <div class="milestones-card-wrapper"
-                            style="background: #e8f4f3; border: 1.5px solid rgba(42,111,109,0.25); border-radius: 20px; padding: 2.25rem 2.5rem; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); height: 100%;">
-                            <h3 class="timeline-heading" style="margin-top: 0; margin-bottom: 1.5rem;">
+                        <div class="milestones-card-wrapper">
+                            <h3 class="timeline-heading" style="margin-top: 0; margin-bottom: 1.75rem; color: #0f172a;">
                                 <i data-lucide="graduation-cap" class="heading-icon text-gold"></i>
                                 <span>Academic Milestones</span>
                             </h3>
@@ -387,7 +386,10 @@
                                         <span class="timeline-meta-tag">Super Specialization &bull; 2025</span>
                                         <h4 class="timeline-card-title">Fellowship in Interceptive and Myofunctional
                                             Therapy, Airway Focused Dentistry</h4>
-                                        <p class="timeline-card-loc">Manipal University, Manipal</p>
+                                        <div class="badge-award-mini">
+                                            <i data-lucide="graduation-cap" class="award-mini-icon"></i>
+                                            <span>Manipal University, Manipal</span>
+                                        </div>
                                     </div>
                                 </div>
 
@@ -397,7 +399,10 @@
                                     <div class="timeline-content-card">
                                         <span class="timeline-meta-tag">Postgraduate Degree &bull; 2020</span>
                                         <h4 class="timeline-card-title">MDS in Pediatric and Preventive Dentistry</h4>
-                                        <p class="timeline-card-loc">Sri Sai College of Dental Surgery, Vikarabad</p>
+                                        <div class="badge-award-mini">
+                                            <i data-lucide="graduation-cap" class="award-mini-icon"></i>
+                                            <span>Sri Sai College of Dental Surgery, Vikarabad</span>
+                                        </div>
                                     </div>
                                 </div>
 
@@ -407,7 +412,10 @@
                                     <div class="timeline-content-card">
                                         <span class="timeline-meta-tag">Basic Medical Degree &bull; 2016</span>
                                         <h4 class="timeline-card-title">BDS (Bachelor of Dental Surgery)</h4>
-                                        <p class="timeline-card-loc">Mamata Dental College, Khammam</p>
+                                        <div class="badge-award-mini">
+                                            <i data-lucide="graduation-cap" class="award-mini-icon"></i>
+                                            <span>Mamata Dental College, Khammam</span>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -415,7 +423,7 @@
 
                         <!-- Right Standalone Card: Clinical Practice & Registration Details -->
                         <div class="awards-card-wrapper scroll-reveal delay-200">
-                            <h3 class="timeline-heading" style="margin-top: 0; margin-bottom: 1.5rem;">
+                            <h3 class="timeline-heading" style="margin-top: 0; margin-bottom: 1.75rem; color: #0f172a;">
                                 <i data-lucide="building-2" class="heading-icon text-gold"></i>
                                 <span>Practice &amp; Registration</span>
                             </h3>
@@ -423,7 +431,7 @@
                             <div style="display: grid; gap: 1.15rem;">
                                 <!-- Practice Card -->
                                 <div class="award-card">
-                                    <div class="award-icon-box">🏥</div>
+                                    <div class="award-icon-box-premium teal"><i class="fa-solid fa-hospital-user"></i></div>
                                     <div>
                                         <span
                                             style="font-size: 0.72rem; font-weight: 700; color: var(--color-teal); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.2rem;">Current
@@ -440,7 +448,7 @@
 
                                 <!-- Council Registration -->
                                 <div class="award-card">
-                                    <div class="award-icon-box">🛡️</div>
+                                    <div class="award-icon-box-premium gold"><i class="fa-solid fa-shield-halved"></i></div>
                                     <div>
                                         <span
                                             style="font-size: 0.72rem; font-weight: 700; color: var(--color-teal); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.2rem;">State
@@ -450,14 +458,14 @@
                                             Telangana State Dental Council
                                         </h4>
                                         <p style="margin: 0.25rem 0 0 0; font-size: 0.88rem; color: #64748b;">
-                                            Registration Number: <strong>A-648</strong> (Registered 2017)
+                                            Registration Number: <span class="reg-badge-tag">A-648</span> (Registered 2017)
                                         </p>
                                     </div>
                                 </div>
 
                                 <!-- Languages Spoken -->
                                 <div class="award-card">
-                                    <div class="award-icon-box">🗣️</div>
+                                    <div class="award-icon-box-premium indigo"><i class="fa-solid fa-language"></i></div>
                                     <div>
                                         <span
                                             style="font-size: 0.72rem; font-weight: 700; color: var(--color-teal); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.2rem;">Languages</span>
@@ -2355,7 +2363,7 @@
         </section>
 
         <!-- Contact & Appointment Booking Section -->
-        <section id="contact" class="contact-section" style="padding: 5rem 0; background: var(--color-bg, #f8fafc);">
+        <section id="contact" class="contact-section" style="padding: 5rem 0; background: linear-gradient(145deg, #0d2524 0%, #081717 100%); color: #ffffff;">
             <div class="container">
 
                 <!-- Get in Touch Header & Quick Cards (Matching Screenshot) -->
@@ -2434,7 +2442,12 @@
                         </a>
                     </div>
                 </div>
+            </div>
+        </section>
 
+        <!-- Schedule Appointment Section (Clean White Background) -->
+        <section id="appointment" class="appointment-section" style="padding: 5rem 0; background: #ffffff; color: var(--color-indigo);">
+            <div class="container">
                 <!-- Schedule Consultation Subheader -->
                 <div class="section-header text-center" style="text-align: center; margin-bottom: 3.5rem;">
                     <span class="section-tag font-sans" style="display: inline-block; margin-bottom: 0.5rem;">Direct
