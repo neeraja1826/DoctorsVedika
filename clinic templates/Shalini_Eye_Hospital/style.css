@@ -64,11 +64,19 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .text-gradient {
-    background: linear-gradient(135deg, var(--color-teal) 0%, #0ea5e9 50%, var(--color-teal-dark) 100%);
+    background: linear-gradient(135deg, var(--color-teal) 0%, #0ea5e9 40%, var(--color-gold) 75%, var(--color-teal) 100%);
+    background-size: 200% auto;
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     display: inline-block;
+    animation: gradientShine 6s linear infinite;
+}
+
+@keyframes gradientShine {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
 }
 
 .section-badge {
@@ -148,7 +156,7 @@ h1, h2, h3, h4, h5, h6 {
     background: #f0fdfa;
     border-color: var(--color-teal);
     transform: translateY(-3px);
-    box-shadow: 0 8px 22px rgba(42, 111, 109, 0.18);
+    box-shadow: 0 8px 22px rgba(42, 111, 109, 0.15);
 }
 
 /* Navigation Bar */
@@ -179,23 +187,16 @@ h1, h2, h3, h4, h5, h6 {
     text-decoration: none;
 }
 
-.brand-icon-box {
-    width: 44px;
-    height: 44px;
-    border-radius: 12px;
-    background: linear-gradient(135deg, var(--color-teal) 0%, var(--color-teal-dark) 100%);
-    color: #ffffff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.3rem;
-    box-shadow: 0 4px 12px rgba(42, 111, 109, 0.25);
+.brand-logo {
+    height: 46px;
+    width: auto;
+    object-fit: contain;
 }
 
 .brand-text-box h3 {
     font-size: 1.25rem;
     font-weight: 800;
-    color: var(--color-indigo);
+    color: var(--color-dark);
     line-height: 1.1;
 }
 
@@ -227,7 +228,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Hero Section */
 .hero-section {
-    padding: 9rem 0 5rem 0;
+    padding: 5.5rem 0 5rem 0;
     position: relative;
     background: radial-gradient(circle at 80% 20%, rgba(42, 111, 109, 0.08) 0%, transparent 60%),
                 radial-gradient(circle at 10% 80%, rgba(212, 175, 55, 0.08) 0%, transparent 60%),
@@ -303,6 +304,82 @@ h1, h2, h3, h4, h5, h6 {
     transform: scale(1.04);
 }
 
+/* Hero Entrance Animations */
+.hero-badge-anim {
+    opacity: 0;
+    transform: translateY(-16px);
+    animation: heroFadeDown 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-delay: 0.1s;
+}
+
+/* Typewriter cursor */
+.hero-title-anim {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+}
+
+.typewriter-cursor {
+    display: inline-block;
+    width: 3px;
+    background: var(--color-teal);
+    margin-left: 3px;
+    animation: cursorBlink 0.75s step-end infinite;
+    vertical-align: text-bottom;
+    border-radius: 2px;
+}
+
+@keyframes cursorBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* After-title: each element hides until JS adds .item-revealed */
+.hero-desc-anim,
+.hero-actions-anim,
+.hero-stats-anim {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-desc-anim.item-revealed,
+.hero-actions-anim.item-revealed,
+.hero-stats-anim.item-revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero-visual-anim {
+    opacity: 0;
+    transform: translateX(35px) scale(0.96);
+    animation: heroVisualEntrance 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-delay: 0.35s;
+}
+
+@keyframes heroFadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heroVisualEntrance {
+    from {
+        opacity: 0;
+        transform: translateX(35px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
 .hero-floating-pill {
     position: absolute;
     bottom: 1.5rem;
@@ -317,7 +394,67 @@ h1, h2, h3, h4, h5, h6 {
     align-items: center;
     gap: 1rem;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    animation: floatingPill 4s ease-in-out infinite;
 }
+
+@keyframes floatingPill {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+/* Scroll Reveal Animations */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+}
+
+.scroll-reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.scroll-reveal.fade-in-left {
+    transform: translateX(-40px);
+}
+
+.scroll-reveal.fade-in-left.revealed {
+    transform: translateX(0);
+}
+
+.scroll-reveal.fade-in-right {
+    transform: translateX(40px);
+}
+
+.scroll-reveal.fade-in-right.revealed {
+    transform: translateX(0);
+}
+
+.scroll-reveal.fade-in-top {
+    transform: translateY(-30px);
+}
+
+.scroll-reveal.fade-in-top.revealed {
+    transform: translateY(0);
+}
+
+.scroll-reveal.zoom-in {
+    transform: scale(0.92);
+}
+
+.scroll-reveal.zoom-in.revealed {
+    transform: scale(1);
+}
+
+.scroll-reveal.delay-100 { transition-delay: 0.1s; }
+.scroll-reveal.delay-150 { transition-delay: 0.15s; }
+.scroll-reveal.delay-200 { transition-delay: 0.2s; }
+.scroll-reveal.delay-250 { transition-delay: 0.25s; }
+.scroll-reveal.delay-300 { transition-delay: 0.3s; }
+.scroll-reveal.delay-350 { transition-delay: 0.35s; }
+.scroll-reveal.delay-400 { transition-delay: 0.4s; }
+.scroll-reveal.delay-500 { transition-delay: 0.5s; }
 
 .pill-icon-box {
     width: 44px;
