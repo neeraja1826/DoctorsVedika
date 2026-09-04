@@ -443,7 +443,6 @@ document.addEventListener('DOMContentLoaded', () => {
     '.stat-card',
     '.book-card',
     '.publication-item-card',
-    '.trust-card',
     '.contact-quick-card',
     '.location-item-card',
     '.booking-card',

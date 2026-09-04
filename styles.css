@@ -2041,21 +2041,6 @@ header#home .doodle {
   transition: opacity 0.3s;
 }
 
-/* 2. Specialization Filters (Mobile) */
-@media (max-width: 768px) {
-  .specialization-filters {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    justify-content: flex-start;
-    padding-bottom: 10px;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-  }
-
-  .specialization-filters::-webkit-scrollbar {
-    display: none;
-  }
-}
 
 /* 3. Knowledge Hub Visual Anchors */
 .icon-glow-wrapper {
@@ -3833,6 +3818,8 @@ body::before {
   justify-content: center;
   margin-bottom: 2rem;
   width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .specialization-filters {
@@ -3843,7 +3830,7 @@ body::before {
   white-space: nowrap;
   gap: 0.35rem;
   margin: 0 auto;
-  padding: 0.35rem 0.5rem;
+  padding: 0.35rem 1rem;
   background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
@@ -3852,6 +3839,8 @@ body::before {
   box-shadow: 0 10px 30px -4px rgba(13, 148, 136, 0.1), 0 2px 6px rgba(1, 182, 175, 0.06);
   max-width: 100%;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
 }
 
 .specialization-filters::-webkit-scrollbar {
@@ -3872,6 +3861,7 @@ body::before {
   align-items: center;
   gap: 0.35rem;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .filter-btn:hover {
@@ -3896,6 +3886,51 @@ body::before {
   background: var(--primary);
   color: #ffffff;
   border-color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .specialization-filters-wrapper {
+    justify-content: flex-start;
+    padding: 0 0.5rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .specialization-filters-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+
+  .specialization-filters {
+    justify-content: flex-start;
+    padding: 0.35rem 0.85rem;
+    gap: 0.35rem;
+    width: max-content;
+    max-width: 100%;
+    border-radius: 100px;
+  }
+
+  .filter-btn {
+    padding: 0.42rem 0.85rem;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .specialization-filters-wrapper {
+    padding: 0 0.25rem;
+  }
+
+  .specialization-filters {
+    padding: 0.3rem 0.75rem;
+    gap: 0.25rem;
+  }
+
+  .filter-btn {
+    padding: 0.38rem 0.75rem;
+    font-size: 0.75rem;
+  }
 }
 
 @keyframes cardBounceIn {
@@ -4591,17 +4626,63 @@ body::before {
 
   .doctor-directory-grid {
     grid-template-columns: 1fr;
-    max-width: 360px;
+    max-width: 380px;
+    margin: 0 auto;
     gap: 1.25rem;
   }
 
   .doc-portrait-frame {
-    height: 165px;
-    flex-basis: 165px;
+    height: 220px;
+    flex-basis: 220px;
   }
 
   .doctor-minimal-card {
-    height: 233px;
+    height: auto;
+    min-height: 290px;
+  }
+
+  /* Doctor Portrait Framing on Mobile */
+  .doc-portrait-frame img {
+    transform: none !important;
+    object-fit: cover !important;
+    object-position: center 18% !important;
+  }
+
+  .doc-portrait-frame img[src*="mrudula"],
+  .doc-portrait-frame img.zoom-portrait-mrudula {
+    object-position: center 20% !important;
+  }
+
+  .doc-portrait-frame img[src*="mounika"],
+  .doc-portrait-frame img.zoom-portrait-mounika {
+    object-position: center 18% !important;
+  }
+
+  .doc-portrait-frame img[src*="krishna_kishore"],
+  .doc-portrait-frame img.zoom-portrait-kishore {
+    object-position: center 16% !important;
+  }
+
+  .doc-portrait-frame img[src*="pulla_rao"],
+  .doc-portrait-frame img.zoom-portrait-pulla-rao {
+    object-position: center 18% !important;
+  }
+
+  .doc-portrait-frame img[src*="keerthi"],
+  .doc-portrait-frame img.zoom-portrait {
+    object-position: center 20% !important;
+  }
+
+  .doc-portrait-frame img[src*="narayana_rao"] {
+    object-position: center 15% !important;
+  }
+
+  .doc-portrait-frame img[src*="shalini"] {
+    object-position: center 15% !important;
+  }
+
+  .doc-portrait-frame img[src*="babu"] {
+    object-position: center 15% !important;
   }
 
   .knowledge-content {
@@ -4644,25 +4725,30 @@ body::before {
     --cylinder-radius: 220px;
   }
 
+  .doctor-directory-grid {
+    max-width: 100%;
+  }
+
   .doc-portrait-frame {
-    height: 155px;
-    flex-basis: 155px;
+    height: 210px;
+    flex-basis: 210px;
   }
 
   .doctor-minimal-card {
-    height: 223px;
+    height: auto;
+    min-height: 280px;
   }
 
   .doc-info-wrap {
-    padding: 0.75rem 0.85rem;
+    padding: 0.85rem 1rem;
   }
 
   .doc-name {
-    font-size: 0.94rem;
+    font-size: 0.96rem;
   }
 
   .doc-specialization {
-    font-size: 0.72rem;
+    font-size: 0.74rem;
   }
 }
 

@@ -167,6 +167,8 @@ const initDoctorsVedika = () => {
         specializationButtons.forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
 
+        btn.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+
         let filteredDoctors = allDoctors.filter((doctor) => {
           if (specialization === "All Specializations") {
             return true;
@@ -187,6 +189,7 @@ const initDoctorsVedika = () => {
         reorderCards(sortedDoctors);
         specializationButtons.forEach((b) => b.classList.remove("active"));
         mostExperiencedBtn.classList.add("active");
+        mostExperiencedBtn.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
       });
     }
 

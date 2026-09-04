@@ -431,9 +431,9 @@ img {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    padding: 10rem 0 6rem 0;
+    padding: 10rem 0 7rem 0;
     background: linear-gradient(135deg, var(--color-ivory), #f0f7f7);
-    overflow: hidden;
+    overflow: visible;
 }
 
 /* Abstract Background Blobs */
@@ -679,7 +679,7 @@ img {
     justify-content: center;
     flex-shrink: 0;
     width: 100%;
-    contain: layout paint;
+    contain: layout;
     will-change: transform;
 }
 
@@ -11553,4 +11553,231 @@ span.flatpickr-weekday {
     transform: scale(1.22) rotate(15deg);
     color: #fde047 !important;
     transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================================================================
+   ENHANCED SECTION DIVISION & SOFT BACKGROUND SYSTEM (CLEAN & NON-ENDLESS)
+   ========================================================================== */
+
+/* Page Level Smooth Container & Background Alternating Harmony */
+body {
+    background-color: #F8FAF9 !important;
+    color: var(--color-text);
+}
+
+/* 1. Hero Section (#home) */
+.hero-section {
+    background: linear-gradient(135deg, #FAF9F6 0%, #E8F4F3 60%, #E0F2F1 100%) !important;
+    padding: 9rem 0 7.5rem 0 !important;
+    border-bottom-left-radius: 36px;
+    border-bottom-right-radius: 36px;
+    box-shadow: 0 12px 35px -10px rgba(42, 111, 109, 0.08);
+    position: relative;
+    margin-bottom: 2.5rem;
+    overflow: visible !important;
+}
+
+.hero-visual {
+    contain: layout !important;
+    overflow: visible !important;
+}
+
+.floating-badge-card {
+    bottom: -0.5rem !important;
+    right: -1rem !important;
+    z-index: 10 !important;
+}
+
+/* 2. About & Qualifications Section (#about) */
+.about-lux-section,
+#about {
+    background: #FFFFFF !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.03) !important;
+    border: 1px solid rgba(226, 232, 240, 0.9) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 3. Areas of Expertise Section (#expertise) */
+.expertise-section,
+#expertise {
+    background: #F0F7F6 !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(42, 111, 109, 0.06) !important;
+    border: 1px solid rgba(42, 111, 109, 0.12) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 4. Phacoemulsification & Cataract Center Section (#phacoemulsification) */
+.phaco-premium-section,
+#phacoemulsification {
+    background: #FFFFFF !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.03) !important;
+    border: 1px solid rgba(226, 232, 240, 0.9) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 5. Hospital Services Offered Section (#services) */
+.services-section,
+#services {
+    background: #F4F8F8 !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(42, 111, 109, 0.05) !important;
+    border: 1px solid rgba(42, 111, 109, 0.1) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 6. Signature Treatments Section (#signature-treatments) */
+.signature-treatments-section,
+#signature-treatments {
+    background: linear-gradient(135deg, rgba(224, 242, 241, 0.6), rgba(245, 252, 251, 0.95)) !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(42, 111, 109, 0.06) !important;
+    border: 1px solid rgba(42, 111, 109, 0.12) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 7. Tagline Banner Strip */
+.tagline-banner {
+    background: linear-gradient(135deg, #1C4D4A 0%, #2A6F6D 100%) !important;
+    margin: 2.5rem auto !important;
+    padding: 2.5rem 2rem !important;
+    border-radius: 24px !important;
+    box-shadow: 0 15px 35px -5px rgba(42, 111, 109, 0.25) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 8. Stats Section (.stats-section) */
+.stats-section {
+    background: linear-gradient(135deg, #1C4D4A 0%, #163C39 100%) !important;
+    margin: 2.5rem auto !important;
+    padding: 4rem 2rem !important;
+    border-radius: 32px !important;
+    box-shadow: 0 20px 40px -10px rgba(22, 60, 57, 0.3) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+    overflow: hidden;
+}
+
+/* 9. Achievements & Outreach Section (#achievements) */
+.achievements-section,
+#achievements {
+    background: #FFFFFF !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.03) !important;
+    border: 1px solid rgba(226, 232, 240, 0.9) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 10. Philosophy Callout Section (.philosophy-section) */
+.philosophy-section {
+    background: linear-gradient(135deg, #1E293B 0%, #1C4D4A 100%) !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 2rem !important;
+    border-radius: 32px !important;
+    box-shadow: 0 20px 40px -10px rgba(30, 41, 59, 0.25) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+    overflow: hidden;
+}
+
+/* 11. Clinical Operatory Gallery Section (#clinical-gallery) */
+.clinical-gallery-section,
+#clinical-gallery {
+    background: #F2F7F8 !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(42, 111, 109, 0.05) !important;
+    border: 1px solid rgba(42, 111, 109, 0.1) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 12. Testimonials Section (#testimonials) */
+.media-section,
+#testimonials {
+    background: #FFFFFF !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.03) !important;
+    border: 1px solid rgba(226, 232, 240, 0.9) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 13. Frequently Asked Questions Section (#faq-section) */
+.faq-section,
+#faq-section {
+    background: #F4F8F8 !important;
+    margin: 2.5rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(42, 111, 109, 0.05) !important;
+    border: 1px solid rgba(42, 111, 109, 0.1) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* 14. Hospital Locations & Contact Section (#contact) */
+.contact-section,
+#contact {
+    background: #FFFFFF !important;
+    margin: 2.5rem auto 4rem auto !important;
+    padding: 4.5rem 0 !important;
+    border-radius: 32px !important;
+    box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.03) !important;
+    border: 1px solid rgba(226, 232, 240, 0.9) !important;
+    max-width: 1380px !important;
+    width: 96% !important;
+}
+
+/* Responsiveness for Section Framing */
+@media (max-width: 768px) {
+    .hero-section {
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        padding: 7rem 0 3.5rem 0 !important;
+        margin-bottom: 1.5rem;
+    }
+
+    .about-lux-section, #about,
+    .expertise-section, #expertise,
+    .phaco-premium-section, #phacoemulsification,
+    .services-section, #services,
+    .signature-treatments-section, #signature-treatments,
+    .tagline-banner,
+    .stats-section,
+    .achievements-section, #achievements,
+    .philosophy-section,
+    .clinical-gallery-section, #clinical-gallery,
+    .media-section, #testimonials,
+    .faq-section, #faq-section,
+    .contact-section, #contact {
+        border-radius: 20px !important;
+        margin: 1.5rem auto !important;
+        padding: 3rem 1rem !important;
+        width: 98% !important;
+    }
 }
