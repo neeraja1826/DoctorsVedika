@@ -4038,7 +4038,7 @@ body::before {
 .doc-portrait-frame img.zoom-portrait-mounika {
   transform: scale(1);
   transform-origin: center top;
-  object-position: center 10% !important;
+  object-position: center top !important;
 }
 
 .doc-portrait-frame img.zoom-portrait-kishore {
@@ -4655,7 +4655,7 @@ body::before {
 
   .doc-portrait-frame img[src*="mounika"],
   .doc-portrait-frame img.zoom-portrait-mounika {
-    object-position: center 18% !important;
+    object-position: center top !important;
   }
 
   .doc-portrait-frame img[src*="krishna_kishore"],

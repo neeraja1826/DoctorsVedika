@@ -122,7 +122,7 @@
                         A Comfortable, State-of-the-Art Environment Designed for Complete Family Dental Care
                     </h2>
                     <p style="font-size: 1.02rem; color: var(--color-slate); line-height: 1.7; margin-bottom: 1.25rem;">
-                        At Tooth Medic Family Dental Care, we believe that positive early dental experiences shape a lifetime of healthy oral habits. Our clinic is built around non-threatening communication, behavioral guidance, and high-precision clinical techniques.
+                        At Tooth Medic Family Dental Care, we provide comprehensive, gentle dental care for every member of your family—from toddlers and teenagers to adults and seniors. Our clinic combines high-precision clinical technology with a comfortable, stress-free environment for all age groups.
                     </p>
 
                     <ul class="about-highlights-list">
@@ -163,8 +163,7 @@
 
             <div class="doctor-profile-card scroll-reveal zoom-in delay-150">
                 <div class="doctor-avatar-circle">
-                    <img src="images/dr_mounika_profile.jpg"
-                        onerror="this.src='images/avatar_mounika.jpg'" alt="Dr. Pulluru Mounika">
+                    <img src="images/Dr_Pulluru_Mounika.png" alt="Dr. Pulluru Mounika">
                 </div>
                 <div class="doctor-title-box">
                     <h3 class="serif-font">Dr. Pulluru Mounika</h3>
@@ -448,12 +447,6 @@
                             <td style="color: var(--color-primary);">Available on Request</td>
                         </tr>
                     </table>
-
-                    <div style="margin-top: 1.75rem;">
-                        <a href="https://maps.app.goo.gl/94cP2K2mK9hxPXPU8?g_st=ac" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%; justify-content: center;">
-                            <i class="fa-solid fa-diamond-turn-right"></i> Get Directions on Google Maps
-                        </a>
-                    </div>
                 </div>
 
                 <!-- Booking Form Panel -->
@@ -510,6 +503,28 @@
                     </form>
                 </div>
             </div>
+
+            <!-- Separate Google Maps Location Block (Under Clinic Card & Booking Card) -->
+            <div class="google-maps-wrapper scroll-reveal fade-in-bottom delay-300" style="margin-top: 2rem; background: #ffffff; border-radius: 20px; padding: 1.25rem 1.5rem; border: 1.5px solid rgba(42, 111, 109, 0.18); box-shadow: var(--shadow-soft);">
+                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                        <div style="width: 40px; height: 40px; border-radius: 10px; background: #e0f2f1; display: flex; align-items: center; justify-content: center; color: var(--color-primary); font-size: 1.15rem;">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <div>
+                            <h3 class="serif-font" style="margin: 0; font-size: 1.2rem; color: var(--color-dark);">Find Us on Google Maps</h3>
+                            <p style="margin: 0; font-size: 0.85rem; color: var(--color-muted);">6-4-468, Plot 4-B, Krishna Nagar Colony, Beside Axis Bank Lane, Musheerabad, Hyderabad</p>
+                        </div>
+                    </div>
+                    <a href="https://maps.app.goo.gl/94cP2K2mK9hxPXPU8?g_st=ac" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 1.1rem; font-size: 0.88rem;">
+                        <i class="fa-solid fa-diamond-turn-right"></i> Get Directions <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.8rem;"></i>
+                    </a>
+                </div>
+
+                <div style="width: 100%; height: 230px; border-radius: 14px; overflow: hidden; border: 1px solid rgba(42, 111, 109, 0.12);">
+                    <iframe src="https://maps.google.com/maps?q=Tooth+Medic+Family+Dental+Care+Musheerabad+Hyderabad&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -518,11 +533,14 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-                        <img src="images/tooth_medic_clinic.png" alt="Tooth Medic" style="height: 38px; border-radius: 6px;">
-                        <h4 style="margin: 0; color: #ffffff;">Tooth Medic</h4>
+                    <div class="footer-vedika-brand" style="margin-bottom: 1.25rem;">
+                        <a href="index.html" style="display: inline-flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; text-decoration: none;">
+                            <img src="images/Logo11.png" alt="Doctors Vedika Logo" style="height: 45px; width: auto; object-fit: contain; display: block;">
+                            <span style="font-size: 0.7rem; color: #64748b; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;">Verified Medical Network</span>
+                        </a>
                     </div>
-                    <p style="font-size: 0.88rem; line-height: 1.6; color: #94a3b8;">
+                    <h4 style="margin: 0 0 0.5rem 0; color: #0f172a;">Tooth Medic</h4>
+                    <p style="font-size: 0.88rem; line-height: 1.6; color: #475569;">
                         Premier center for pediatric dentistry, conscious sedation, interceptive orthodontics, and hospital GA full-mouth rehabilitation in Musheerabad, Hyderabad.
                     </p>
                 </div>
@@ -561,8 +579,8 @@
                 </div>
             </div>
 
-            <div class="footer-bottom">
-                <p>&copy; <span id="currentYear"></span> Tooth Medic Family Dental Care. All Rights Reserved. | Verified by Doctors Vedika</p>
+            <div class="footer-bottom" style="text-align: center; padding-top: 2rem; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                <p style="margin: 0; font-size: 0.85rem; color: #94a3b8;">&copy; <span id="currentYear"></span> Tooth Medic Family Dental Care. All Rights Reserved. | Powered by <a href="index.html" style="color: #ffffff; text-decoration: none; font-weight: 700;">Doctors Vedika Network</a></p>
             </div>
         </div>
     </footer>

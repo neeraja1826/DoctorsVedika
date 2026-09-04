@@ -31,6 +31,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Style Sheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="./style.css">
 </head>
 
@@ -659,63 +660,95 @@
                             </div>
                             <div class="appointment-status form-feedback hidden" role="status" aria-live="polite"></div>
                             <button type="submit" class="btn btn-primary btn-lg form-btn">Confirm Request</button>
-                            <p class="form-notice"> *By submitting, you agree to be contacted for medical appointment purposes. </p>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Site Footer -->
+        </section>        <!-- Site Footer -->
         <footer class="site-footer" style="position:relative;">
             <div class="container">
-                <!-- Footer Links Grid -->
-                <div class="footer-links-grid" style="grid-template-columns: 1fr auto; width: 100%; margin-bottom: 2rem;">
-                    <!-- Column 1: Doctor Info -->
-                    <div>
-                        <h3 class="footer-col-title" style="margin-bottom: 0.75rem;">Dr. D.V.L. Narayana Rao</h3>
-                        <div class="footer-col-text">
-                            <p style="font-weight: 500; color: #ffffff; margin-bottom: 0.25rem;">Senior Surgical
-                                Gastroenterologist | 30+ Years of Excellence in Surgical Care</p>
+                <!-- Top Brand & Doctors Vedika Card Row -->
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem; margin-bottom: 3.5rem; padding-bottom: 2.5rem; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+                    <div style="max-width: 650px;">
+                        <h2 class="footer-brand-title">Dr. D.V.L. Narayana Rao</h2>
+                        <div class="footer-brand-subtitle">
+                            Senior Surgical Gastroenterologist &amp; GI Onco-Surgeon
+                        </div>
+                        <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;">
+                            Over 30 years of surgical excellence in laparoscopic, bariatric, complex hepato-biliary, and GI surgical oncology care at TX Hospitals, Banjara Hills, Hyderabad.
+                        </p>
+                        <div class="footer-trust-chips">
+                            <span class="footer-trust-chip"><i class="fa-solid fa-award"></i> 30+ Years Experience</span>
+                            <span class="footer-trust-chip"><i class="fa-solid fa-user-doctor"></i> 20,000+ Surgeries</span>
+                            <span class="footer-trust-chip"><i class="fa-solid fa-building-circle-check"></i> TX Hospitals, Banjara Hills</span>
                         </div>
                     </div>
-                    <!-- Doctors Vedika Branding Logo aligned straight with Dr. D.V.L. Narayana Rao title -->
-                    <div class="footer-vedika-brand"
-                        style="display: inline-flex; flex-direction: column; align-items: center; gap: 0.3rem;">
-                        <img src="../../../images/Logo11.png" alt="Doctors Vedika Logo"
-                            style="width: 270px; height: auto; object-fit: contain; opacity: 0.95;">
-                        <span style="font-size: 0.75rem; opacity: 0.65; white-space: nowrap; line-height: 1; font-weight: 500;">Powered by Doctors Vedika</span>
+
+                    <!-- White Card Container for Logo11.png -->
+                    <div class="footer-vedika-card">
+                        <a href="../../../index.html" aria-label="Doctors Vedika Network">
+                            <img src="../../../images/Logo11.png" alt="Doctors Vedika Logo">
+                        </a>
+                        <span>Verified Specialist Network</span>
                     </div>
                 </div>
-                    <!-- Column 2: Quick Links -->
+
+                <!-- Main Footer Grid (3 Columns) -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 3rem; margin-bottom: 3rem;">
+                    <!-- Column 1: Quick Links -->
                     <div>
-                        <h3 class="footer-col-title">Quick Links</h3>
+                        <h3 class="footer-col-title">Quick Navigation</h3>
                         <ul class="footer-col-links-list">
-                            <li><a href="#about" class="footer-col-link">About</a></li>
-                            <li><a href="#expertise" class="footer-col-link">Expertise</a></li>
-                            <li><a href="#experience" class="footer-col-link">Experience</a></li>
-                            <li><a href="#contact" class="footer-col-link">Contact</a></li>
+                            <li><a href="#about" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> About Dr. Narayana Rao</a></li>
+                            <li><a href="#expertise" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> Surgical Expertise</a></li>
+                            <li><a href="#experience" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> Clinical Experience</a></li>
+                            <li><a href="#awards" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> Awards &amp; Recognition</a></li>
+                            <li><a href="#contact" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> Book Consultation</a></li>
                         </ul>
                     </div>
-                    <!-- Column 3: Contact Info -->
+
+                    <!-- Column 2: Surgical Specialties -->
                     <div>
-                        <h3 class="footer-col-title">Contact</h3>
-                        <div class="footer-col-text">
-                            <p style="margin-bottom: 0.5rem;"><strong>Phone:</strong> +91 98480 12345</p>
-                            <p style="margin-bottom: 0.5rem;"><strong>Email:</strong> contact@drdvlnarayanarao.com</p>
+                        <h3 class="footer-col-title">Surgical Specialties</h3>
+                        <ul class="footer-col-links-list">
+                            <li><a href="#expertise" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> Advanced Laparoscopic Surgery</a></li>
+                            <li><a href="#expertise" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> Bariatric &amp; Metabolic Surgery</a></li>
+                            <li><a href="#expertise" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> Hepato-Pancreato-Biliary (HPB)</a></li>
+                            <li><a href="#expertise" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> GI Surgical Oncology</a></li>
+                            <li><a href="#expertise" class="footer-col-link"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; color: #38bdf8;"></i> Hernia &amp; Abdominal Wall Care</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Contact & OPD Location -->
+                    <div>
+                        <h3 class="footer-col-title">OPD &amp; Direct Contact</h3>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <strong style="color: #ffffff; display: block; margin-bottom: 0.2rem;">Practice Location:</strong>
+                                TX Hospitals, Road No. 1, Beside Axis Bank Lane, Banjara Hills, Hyderabad, Telangana 500034
+                            </div>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <strong style="color: #ffffff; display: block; margin-bottom: 0.2rem;">Direct Helpline:</strong>
+                                <a href="tel:+919848012345" style="color: #38bdf8; text-decoration: none; font-weight: 700;">+91-9848012345</a>
+                            </div>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <strong style="color: #ffffff; display: block; margin-bottom: 0.2rem;">Email Address:</strong>
+                                <a href="mailto:contact@drdvlnarayanarao.com" style="color: #38bdf8; text-decoration: none;">contact@drdvlnarayanarao.com</a>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Copyright footer bottom -->
+                <!-- Copyright Footer Bottom -->
                 <div class="footer-bottom">
-                    <p>© <span id="copyrightYear">2026</span> Dr. D.V.L. Narayana Rao. All rights reserved.</p>
-                    <p class="footer-disclaimer">Medical Disclaimer: The information provided on this website is for
-                        educational purposes only and is not a substitute for professional medical advice.</p>
+                    <p>&copy; <span id="copyrightYear">2026</span> Dr. D.V.L. Narayana Rao. All Rights Reserved. | Powered by <a href="../../../index.html" style="color: #ffffff; text-decoration: none; font-weight: 700;">Doctors Vedika Network</a></p>
+                    <p class="footer-disclaimer">Medical Disclaimer: The information provided on this website is intended solely for educational purposes and does not replace formal medical advice, diagnosis, or surgical consultation.</p>
                 </div>
             </div>
-  </div>
-    </div>
+        </footer>
     <!-- Toast Notification -->
     <div class="toast-notification" id="appointmentToast">
         <i data-lucide="check-circle" style="width: 20px; height: 20px;"></i>
