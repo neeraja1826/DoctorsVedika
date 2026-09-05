@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Park Clinics | Premier Pediatric Center &amp; Multi-Specialty Family Healthcare</title>
+    <meta name="description"
+        content="Park Clinics - Advanced Pediatric Care, Child Immunization, Newborn Screening, Pediatric Asthma &amp; Comprehensive Family Healthcare with Dr. Rajitha Bollampally.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Clinic Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="../../images/park_clinics_logo.jpg">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand-wrapper">
+                <img src="../../images/park_clinics_logo.jpg" alt="Park Clinics Healthcare" class="brand-logo">
+                <div class="brand-text-box">
+                    <h3>Park Clinics</h3>
+                    <span>Pediatric &amp; Family Care</span>
+                </div>
+            </a>
+
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About Clinic</a>
+                <a href="#specialists" class="nav-link">Specialists</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#facilities" class="nav-link">Facilities</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact &amp; Timings</a>
+            </div>
+
+            <button onclick="openBookingModal()" class="btn-primary">
+                <i class="fa-solid fa-calendar-check"></i> Book Appointment
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content-col">
+                    <div class="section-badge hero-badge-anim">
+                        <i class="fa-solid fa-baby"></i> Premier Center for Pediatric &amp; Child Specialty Healthcare
+                    </div>
+                    <h1 id="heroTypewriterTitle" class="hero-title serif-font hero-title-anim"></h1>
+
+                    <p id="heroDesc" class="hero-description hero-desc-anim">
+                        Your trusted healthcare destination for specialized pediatric consultations, infant growth &amp; development monitoring, painless vaccinations, acute infection management, and comprehensive family medical care delivered in a compassionate, child-friendly environment.
+                    </p>
+
+                    <div id="heroActions" class="hero-actions hero-actions-anim">
+                        <button onclick="openBookingModal()" class="btn-primary">
+                            <i class="fa-solid fa-calendar-plus"></i> Schedule Consultation
+                        </button>
+                        <a href="#specialists" class="btn-secondary">
+                            <i class="fa-solid fa-user-doctor"></i> Meet Dr. Rajitha Bollampally
+                        </a>
+                    </div>
+
+                    <div id="heroStats" class="hero-stats-row hero-stats-anim">
+                        <div class="stat-item">
+                            <h4>12+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>20,000+</h4>
+                            <p>Happy Children Treated</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>4.9 &#9733;</h4>
+                            <p>Patient Rating</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual-col hero-visual-anim">
+                    <div class="hero-visual-card">
+                        <img src="../../images/park_clinics_facade.png"
+                            alt="Park Clinics Real Exterior &amp; Entrance Facade">
+                        <div class="hero-floating-pill">
+                            <div class="pill-icon-box">
+                                <i class="fa-solid fa-shield-heart"></i>
+                            </div>
+                            <div>
+                                <h5 style="font-size: 0.95rem; font-weight: 800;">Child-Friendly &amp; Sterile Care</h5>
+                                <p style="font-size: 0.8rem; color: #64748b;">Call / WhatsApp: +91 77020 26222 • Beside YES BANK LTD</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Clinic Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-card scroll-reveal fade-in-left">
+                    <img src="../../images/park_clinics_reception.png" alt="Park Clinics Real Reception Lounge &amp; Waiting Room">
+                </div>
+
+                <div class="about-content-col scroll-reveal fade-in-right delay-150">
+                    <div class="section-badge">
+                        <i class="fa-solid fa-clinic-medical"></i> Practice Philosophy
+                    </div>
+                    <h2 class="serif-font" style="font-size: 2.3rem; margin-bottom: 1.25rem;">
+                        Dedicated Pediatric Excellence &amp; Holistic Family Healthcare
+                    </h2>
+                    <p style="font-size: 1.02rem; color: var(--color-slate); line-height: 1.7; margin-bottom: 1.25rem;">
+                        At Park Clinics, we believe every child deserves gentle, evidence-based medical care in an atmosphere that feels warm and comforting. Designed for complete child and family health, our facility blends modern diagnostic capabilities with gentle bedside care, ensuring stress-free consultations for infants, toddlers, adolescents, and parents.
+                    </p>
+
+                    <ul class="about-highlights-list">
+                        <li class="scroll-reveal delay-100">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Painless Pediatric Vaccination:</strong> Comprehensive WHO &amp; IAP approved immunization schedules delivered with calm, child-friendly protocols.
+                            </div>
+                        </li>
+                        <li class="scroll-reveal delay-300">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Infant Development &amp; Nutrition:</strong> Systematic tracking of physical growth, motor milestones, speech development, and personalized nutrition guidance.
+                            </div>
+                        </li>
+                        <li class="scroll-reveal delay-400">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Hospital-Standard Hygiene:</strong> Rigorous sterilization, air purification, and separate clean consultation rooms for pediatric wellness.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialists Section -->
+    <section id="specialists" class="doctors-section">
+        <div class="container">
+            <div class="section-header scroll-reveal fade-in-top">
+                <div class="section-badge">
+                    <i class="fa-solid fa-stethoscope"></i> Clinical Leadership
+                </div>
+                <h2 class="serif-font">Meet Our Chief Pediatric Consultant</h2>
+                <p>Led by experienced child health specialists dedicated to compassionate pediatric care, preventive wellness, and rapid recovery protocols.</p>
+            </div>
+
+            <div class="doctor-profile-card scroll-reveal zoom-in delay-150">
+                <div class="doctor-avatar-circle">
+                    <img src="../../images/dr_rajitha_bollampally.jpg" alt="Dr. Rajitha Bollampally">
+                </div>
+                <div class="doctor-title-box">
+                    <h3 class="serif-font">Dr. Rajitha Bollampally</h3>
+                    <div class="doctor-designation">Senior Consultant Pediatrician &amp; Child Specialist</div>
+                    <div class="doctor-credentials">MBBS, DNB (Pediatrics) / DCH • 12+ Years Exp.</div>
+                    <p class="doctor-bio">
+                        Highly respected Consultant Pediatrician with over a decade of clinical expertise in child healthcare.
+                        Specialized in newborn assessment, pediatric asthma, allergy management, childhood infectious diseases,
+                        growth delay evaluation, and preventive vaccination care.
+                    </p>
+                    <div class="doctor-specialties-tags">
+                        <span class="specialty-tag">Pediatric Consultations</span>
+                        <span class="specialty-tag">Newborn Care</span>
+                        <span class="specialty-tag">Child Immunization</span>
+                        <span class="specialty-tag">Asthma &amp; Allergy</span>
+                        <span class="specialty-tag">Growth Assessment</span>
+                    </div>
+                    <div>
+                        <button onclick="openBookingModal('Dr. Rajitha Bollampally')" class="btn-primary">
+                            <i class="fa-solid fa-calendar-check"></i> Book Consultation with Dr. Rajitha
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Specialists Strip -->
+            <div style="margin-top: 3rem; background: var(--color-white); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;"
+                class="scroll-reveal delay-250">
+                <div>
+                    <h4 class="serif-font" style="font-size: 1.25rem; margin-bottom: 0.35rem;">Women's Health &amp;
+                        Obstetrics Consultants</h4>
+                    <p style="font-size: 0.92rem; color: var(--color-muted); margin: 0;">In-house Obstetrics &amp;
+                        Gynecology expertise available with Dr. Pavani Pyreddy &amp; Dr. Pooja Gundam for antenatal and
+                        maternal healthcare.</p>
+                </div>
+                <button onclick="openBookingModal('Gynecology / Women\'s Health')" class="btn-secondary">
+                    <i class="fa-solid fa-notes-medical"></i> Inquire Women's Health
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Departments Section -->
+    <section id="services" class="departments-section">
+        <div class="container">
+            <div class="section-header scroll-reveal fade-in-top">
+                <div class="section-badge">
+                    <i class="fa-solid fa-notes-medical"></i> Clinical Services
+                </div>
+                <h2 class="serif-font">Comprehensive Healthcare Offerings</h2>
+                <p>Full spectrum of expert pediatric, infant, and family healthcare treatments delivered with sterile precision.</p>
+            </div>
+
+            <!-- Department Filter Buttons -->
+            <div class="dept-filter-bar scroll-reveal delay-100">
+                <button class="dept-tab-btn active" onclick="filterServices('all', this)">All Treatments</button>
+                <button class="dept-tab-btn" onclick="filterServices('pediatrics', this)">Pediatric Care</button>
+                <button class="dept-tab-btn" onclick="filterServices('vaccination', this)">Vaccinations</button>
+                <button class="dept-tab-btn" onclick="filterServices('newborn', this)">Newborn Care</button>
+                <button class="dept-tab-btn" onclick="filterServices('womens', this)">Women's Health</button>
+            </div>
+
+            <div class="departments-grid">
+                <!-- Card 1: Newborn Care -->
+                <div class="department-card service-item pediatrics newborn scroll-reveal delay-100">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-baby"></i>
+                    </div>
+                    <h4 class="serif-font">Newborn &amp; Infant Care</h4>
+                    <p>Comprehensive neonatal screening, neonatal jaundice monitoring, infant weight &amp; head circumference tracking, umbilical cord care, and lactation counseling.</p>
+                </div>
+
+                <!-- Card 2: Immunization -->
+                <div class="department-card service-item vaccination pediatrics scroll-reveal delay-150">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-syringe"></i>
+                    </div>
+                    <h4 class="serif-font">Childhood Vaccination &amp; Immunization</h4>
+                    <p>Complete WHO &amp; IAP approved vaccination schedules from birth to adolescence, utilizing pain-minimizing injection techniques and digital reminder alerts.</p>
+                </div>
+
+                <!-- Card 3: Asthma & Respiratory -->
+                <div class="department-card service-item pediatrics scroll-reveal delay-200">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-lungs"></i>
+                    </div>
+                    <h4 class="serif-font">Pediatric Asthma &amp; Respiratory Care</h4>
+                    <p>Advanced nebulization therapy, wheezing management, croup stabilization, seasonal allergic bronchitis care, and childhood chest infection treatment.</p>
+                </div>
+
+                <!-- Card 4: Growth & Milestones -->
+                <div class="department-card service-item pediatrics scroll-reveal delay-250">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h4 class="serif-font">Growth &amp; Development Monitoring</h4>
+                    <p>Systematic assessment of physical growth percentiles, motor milestones, speech development, cognitive progress, and early developmental intervention.</p>
+                </div>
+
+                <!-- Card 5: Fever & Infections -->
+                <div class="department-card service-item pediatrics scroll-reveal delay-300">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-temperature-arrow-up"></i>
+                    </div>
+                    <h4 class="serif-font">Acute Fever &amp; Infectious Diseases</h4>
+                    <p>Rapid clinical diagnosis and evidence-based treatment for viral fevers, influenza, tonsillitis, otitis media (ear infection), and childhood rashes.</p>
+                </div>
+
+                <!-- Card 6: Gastro & Dehydration -->
+                <div class="department-card service-item pediatrics scroll-reveal delay-350">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-stomach"></i>
+                    </div>
+                    <h4 class="serif-font">Pediatric Gastroenterology &amp; ORS Therapy</h4>
+                    <p>Diagnosis and care for acute diarrhea, vomiting, pediatric gastroenteritis, infant colic, constipation, lactose intolerance, and rehydration therapy.</p>
+                </div>
+
+                <!-- Card 7: Nutrition & Anemia -->
+                <div class="department-card service-item pediatrics scroll-reveal delay-100">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-apple-whole"></i>
+                    </div>
+                    <h4 class="serif-font">Pediatric Nutrition &amp; Anemia Care</h4>
+                    <p>Customized dietary plans for fussy eaters, iron deficiency anemia management, vitamin D supplementation, childhood obesity guidance, and growth restoration.</p>
+                </div>
+
+                <!-- Card 8: Allergy & Immunotherapy -->
+                <div class="department-card service-item pediatrics scroll-reveal delay-150">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-shield-virus"></i>
+                    </div>
+                    <h4 class="serif-font">Childhood Allergy &amp; Eczema Management</h4>
+                    <p>Clinical evaluation of food allergies, allergic rhinitis, chronic urticaria (hives), childhood eczema (atopic dermatitis), and environmental allergen guidance.</p>
+                </div>
+
+                <!-- Card 9: Pediatric Skin Care -->
+                <div class="department-card service-item pediatrics scroll-reveal delay-200">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-hand-holding-medical"></i>
+                    </div>
+                    <h4 class="serif-font">Pediatric Dermatology &amp; Skin Care</h4>
+                    <p>Gentle medical care for diaper dermatitis, cradle cap, viral exanthems, impetigo, insect bite hypersensitivity, and fungal skin infections in children.</p>
+                </div>
+
+                <!-- Card 10: Adolescent Health -->
+                <div class="department-card service-item pediatrics scroll-reveal delay-250">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-user-gear"></i>
+                    </div>
+                    <h4 class="serif-font">Adolescent Medicine &amp; Wellness</h4>
+                    <p>Specialized healthcare consultations for teenagers, covering pubertal growth spurts, thyroid screening, adolescent posture, and emotional health guidance.</p>
+                </div>
+
+                <!-- Card 11: Antenatal Care -->
+                <div class="department-card service-item womens scroll-reveal delay-300">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-person-breastfeeding"></i>
+                    </div>
+                    <h4 class="serif-font">Antenatal &amp; Maternal Health</h4>
+                    <p>Routine pregnant mother consultations, antenatal fetal monitoring, nutritional counseling during pregnancy, post-natal recovery, and lactation guidance.</p>
+                </div>
+
+                <!-- Card 12: Women's Gynecological Wellness -->
+                <div class="department-card service-item womens scroll-reveal delay-350">
+                    <div class="dept-icon-circle">
+                        <i class="fa-solid fa-user-nurse"></i>
+                    </div>
+                    <h4 class="serif-font">Gynecological Wellness &amp; PCOS Care</h4>
+                    <p>Evaluation of menstrual irregularities, Polycystic Ovary Syndrome (PCOS) management, pelvic pain screening, and adolescent gynaecological wellness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="facilities-section">
+        <div class="container">
+            <div class="section-header scroll-reveal fade-in-top">
+                <div class="section-badge">
+                    <i class="fa-solid fa-building-circle-check"></i> Clinic Amenities &amp; Safety
+                </div>
+                <h2 class="serif-font">Designed for Patient Comfort &amp; Safety</h2>
+                <p>Equipped with modern medical infrastructure, strict infection-control standards, and child-friendly amenities for a stress-free healthcare visit.</p>
+            </div>
+
+            <div class="facilities-grid">
+                <!-- Facility 1 -->
+                <div class="facility-card scroll-reveal delay-100">
+                    <i class="fa-solid fa-child-reaching facility-icon"></i>
+                    <h4 class="serif-font">Child-Friendly Waiting Zone</h4>
+                    <p>Bright, reassuring waiting lounge featuring hygienic toys, picture storybooks, and comfortable seating designed to eliminate hospital anxiety in young kids.</p>
+                </div>
+
+                <!-- Facility 2 -->
+                <div class="facility-card scroll-reveal delay-150">
+                    <i class="fa-solid fa-pump-medical facility-icon"></i>
+                    <h4 class="serif-font">In-House Nebulization Suite</h4>
+                    <p>Quiet, oxygen-fitted respiratory bay for quick bronchodilator nebulization therapy during acute asthma flare-ups and pediatric wheezing episodes.</p>
+                </div>
+
+                <!-- Facility 3 -->
+                <div class="facility-card scroll-reveal delay-200">
+                    <i class="fa-solid fa-prescription-bottle-medical facility-icon"></i>
+                    <h4 class="serif-font">Vaccine Cold-Chain Security</h4>
+                    <p>Dedicated medical-grade refrigeration system with dual digital temperature logging to ensure 100% vaccine potency, safety, and WHO compliance.</p>
+                </div>
+
+                <!-- Facility 4 -->
+                <div class="facility-card scroll-reveal delay-250">
+                    <i class="fa-solid fa-square-virus facility-icon"></i>
+                    <h4 class="serif-font">Class-B Autoclave Sterilization</h4>
+                    <p>Multi-stage autoclave sanitization for diagnostic equipment, single-use disposable barriers, and hospital-grade surface disinfection between patients.</p>
+                </div>
+
+                <!-- Facility 5 -->
+                <div class="facility-card scroll-reveal delay-300">
+                    <i class="fa-solid fa-vial-circle-check facility-icon"></i>
+                    <h4 class="serif-font">Point-of-Care Quick Screening</h4>
+                    <p>Rapid diagnostic screening including pediatric pulse oximetry, blood glucose metering, non-invasive infant jaundice check, and instant fever evaluation.</p>
+                </div>
+
+                <!-- Facility 6 -->
+                <div class="facility-card scroll-reveal delay-350">
+                    <i class="fa-solid fa-file-medical facility-icon"></i>
+                    <h4 class="serif-font">Digital Health Records &amp; Alerts</h4>
+                    <p>Secure electronic health record keeping with automated SMS &amp; WhatsApp reminders for upcoming child vaccination dates and prescription histories.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="reviews" class="testimonials-section">
+        <div class="container">
+            <div class="section-header scroll-reveal fade-in-top">
+                <div class="section-badge">
+                    <i class="fa-solid fa-star"></i> Parent Feedback
+                </div>
+                <h2 class="serif-font">What Patients Say</h2>
+                <p>Trusted by hundreds of families for warm, expert pediatric and family care.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card scroll-reveal delay-100">
+                    <div>
+                        <div class="stars-row">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">
+                            "Dr. Rajitha at Park Clinics is extremely patient and listens carefully to all our concerns.
+                            She doesn't over-prescribe medicines and explains everything clearly. Highly recommended for
+                            kids!"
+                        </p>
+                    </div>
+                    <div class="patient-author">
+                        <div class="author-avatar">SP</div>
+                        <div class="author-info">
+                            <h5 class="serif-font">Sridevi P.</h5>
+                            <span>Verified Parent</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card scroll-reveal delay-150">
+                    <div>
+                        <div class="stars-row">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">
+                            "We take our toddler here for regular vaccinations. The staff makes the child feel very
+                            comfortable, and the process is quick and hassle-free. Convenient location right beside Yes
+                            Bank."
+                        </p>
+                    </div>
+                    <div class="patient-author">
+                        <div class="author-avatar">KR</div>
+                        <div class="author-info">
+                            <h5 class="serif-font">Karthik R.</h5>
+                            <span>Verified Parent</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card scroll-reveal delay-200">
+                    <div>
+                        <div class="stars-row">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">
+                            "Very clean clinic with friendly doctors. When my daughter had sudden high fever, they
+                            accommodated us quickly and provided effective care. Grateful for having Park Clinics
+                            nearby."
+                        </p>
+                    </div>
+                    <div class="patient-author">
+                        <div class="author-avatar">MN</div>
+                        <div class="author-info">
+                            <h5 class="serif-font">Megha N.</h5>
+                            <span>Verified Patient</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Timings Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-col scroll-reveal fade-in-left">
+                    <div class="section-badge"
+                        style="background: rgba(2, 132, 199, 0.2); color: #38bdf8; border-color: rgba(56, 189, 248, 0.4);">
+                        <i class="fa-solid fa-map-location-dot"></i> Visit Park Clinics
+                    </div>
+                    <h2 class="serif-font">Location &amp; Contact Details</h2>
+                    <p>Easily accessible clinic location. Reach out to schedule your consultation or visit our medical center.</p>
+
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h5>Address</h5>
+                                <p>Beside YES BANK LTD, Nallagandla, Serilingampally, Hyderabad, Telangana 500019</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h5>Phone / Helpline</h5>
+                                <p><a href="tel:+917702026222"
+                                        style="color: #38bdf8; text-decoration: none; font-weight: 700;">+91 77020
+                                        26222</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h5>Email Support</h5>
+                                <p>contact@parkclinicsnallagandla.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem;">
+                        <a href="https://maps.google.com/?q=Park+Clinics+Nallagandla" target="_blank"
+                            rel="noopener noreferrer" class="btn-primary">
+                            <i class="fa-solid fa-diamond-turn-right"></i> Get Google Maps Directions
+                        </a>
+                    </div>
+                </div>
+
+                <div class="timings-col scroll-reveal fade-in-right delay-150">
+                    <div class="timings-card">
+                        <h3 class="serif-font"><i class="fa-solid fa-clock"
+                                style="color: var(--color-primary-light); margin-right: 0.5rem;"></i> Clinic Working
+                            Hours</h3>
+
+                        <div class="timing-row">
+                            <span class="day-label">Monday – Saturday (Morning)</span>
+                            <span class="time-val">10:00 AM – 02:00 PM</span>
+                        </div>
+                        <div class="timing-row">
+                            <span class="day-label">Monday – Saturday (Evening)</span>
+                            <span class="time-val">05:00 PM – 11:00 PM</span>
+                        </div>
+                        <div class="timing-row">
+                            <span class="day-label">Sunday (Morning Only)</span>
+                            <span class="time-val">10:00 AM – 02:00 PM</span>
+                        </div>
+
+                        <div
+                            style="margin-top: 2rem; padding: 1.25rem; background: rgba(2, 132, 199, 0.15); border-radius: var(--radius-md); border: 1px solid rgba(56, 189, 248, 0.3);">
+                            <h5 style="color: #38bdf8; font-size: 0.95rem; margin-bottom: 0.35rem;"><i
+                                    class="fa-solid fa-circle-info"></i> Emergency Walk-Ins</h5>
+                            <p style="color: #cbd5e1; font-size: 0.85rem; margin: 0;">For urgent pediatric fevers or
+                                nebulization, walk-ins are prioritized during clinical hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal-overlay">
+        <div class="modal-box">
+            <button onclick="closeBookingModal()" class="modal-close-btn">&times;</button>
+            <h3 class="serif-font">Book Appointment at Park Clinics</h3>
+            <p>Select your consultation details and we will confirm your time slot instantly.</p>
+
+            <form onsubmit="handleBookingSubmit(event)">
+                <div class="form-group">
+                    <label>Patient / Child Name *</label>
+                    <input type="text" class="form-control" placeholder="Enter patient name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Parent / Contact Mobile Number *</label>
+                    <input type="tel" class="form-control" placeholder="+91 XXXXX XXXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Specialist / Department *</label>
+                    <select id="modalDoctorSelect" class="form-control" required>
+                        <option value="Dr. Rajitha Bollampally (Pediatrics)">Dr. Rajitha Bollampally (Senior
+                            Pediatrician)</option>
+                        <option value="Pediatric Vaccination">Painless Childhood Immunization</option>
+                        <option value="Newborn Consultation">Newborn &amp; Infant Care</option>
+                        <option value="Gynecology / Women's Health">Gynecology &amp; Women's Health</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Visit Date *</label>
+                    <input type="date" class="form-control" required>
+                </div>
+
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">
+                    <i class="fa-solid fa-paper-plane"></i> Confirm Booking Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer style="background: #090d16; padding: 2.5rem 0; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+        <div class="container">
+            <div style="text-align: center;">
+                <p style="margin: 0; font-size: 0.88rem; color: #94a3b8;">
+                    &copy; <span id="currentYear"></span> <strong>Park Clinics - Pediatric &amp; Family Healthcare Center</strong>. All Rights
+                    Reserved. |
+                    Powered by <a href="../../index.html"
+                        style="color: #ffffff; text-decoration: none; font-weight: 700;">Doctors Vedika Network</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        /* ── Typewriter Hero Title ── */
+        (function () {
+            var el = document.getElementById('heroTypewriterTitle');
+            if (!el) return;
+
+            var fullText = 'Expert Pediatric & Comprehensive Family Healthcare';
+            var gradientStartAt = 'Expert Pediatric & '.length;
+
+            var cursor = document.createElement('span');
+            cursor.className = 'typewriter-cursor';
+            cursor.style.height = '0.85em';
+            el.appendChild(cursor);
+
+            var i = 0;
+
+            function typeChar() {
+                if (i <= fullText.length) {
+                    var plain = fullText.substring(0, i);
+                    var normalPart = plain.substring(0, Math.min(i, gradientStartAt));
+                    var gradPart = plain.substring(Math.min(i, gradientStartAt));
+
+                    el.innerHTML = '';
+                    if (normalPart) el.appendChild(document.createTextNode(normalPart));
+                    if (gradPart) {
+                        var span = document.createElement('span');
+                        span.className = 'text-gradient';
+                        span.textContent = gradPart;
+                        el.appendChild(span);
+                    }
+                    el.appendChild(cursor);
+                    i++;
+                    setTimeout(typeChar, 50);
+                } else {
+                    setTimeout(function () {
+                        cursor.style.transition = 'opacity 0.3s ease';
+                        cursor.style.opacity = '0';
+                        setTimeout(function () { cursor.remove(); }, 300);
+
+                        var desc = document.getElementById('heroDesc');
+                        var actions = document.getElementById('heroActions');
+                        var stats = document.getElementById('heroStats');
+                        var visual = document.querySelector('.hero-visual-anim');
+
+                        if (visual) visual.classList.add('item-revealed');
+                        if (desc) setTimeout(function () { desc.classList.add('item-revealed'); }, 0);
+                        if (actions) setTimeout(function () { actions.classList.add('item-revealed'); }, 180);
+                        if (stats) setTimeout(function () { stats.classList.add('item-revealed'); }, 360);
+                    }, 350);
+                }
+            }
+
+            setTimeout(typeChar, 300);
+        })();
+
+        /* ── Scroll Reveal Observer ── */
+        (function () {
+            var reveals = document.querySelectorAll('.scroll-reveal');
+            if (!reveals.length) return;
+
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -40px 0px'
+            });
+
+            reveals.forEach(function (el) {
+                observer.observe(el);
+            });
+        })();
+
+        /* ── Modal Booking Handlers ── */
+        function openBookingModal(presetDoctor) {
+            var modal = document.getElementById('bookingModal');
+            if (presetDoctor) {
+                var select = document.getElementById('modalDoctorSelect');
+                for (var i = 0; i < select.options.length; i++) {
+                    if (select.options[i].value.indexOf(presetDoctor) !== -1 || select.options[i].text.indexOf(presetDoctor) !== -1) {
+                        select.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+            modal.classList.add('active');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').classList.remove('active');
+        }
+
+        function handleBookingSubmit(e) {
+            e.preventDefault();
+            alert('Thank you! Your appointment request at Park Clinics has been submitted successfully. Our clinic team will call you back shortly on your contact number to confirm the time slot.');
+            closeBookingModal();
+        }
+
+        /* ── Department Service Filtering ── */
+        function filterServices(category, btnEl) {
+            var buttons = document.querySelectorAll('.dept-tab-btn');
+            buttons.forEach(function (b) { b.classList.remove('active'); });
+            btnEl.classList.add('active');
+
+            var items = document.querySelectorAll('.service-item');
+            items.forEach(function (item) {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
