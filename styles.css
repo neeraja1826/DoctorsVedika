@@ -4036,9 +4036,9 @@ body::before {
 }
 
 .doc-portrait-frame img.zoom-portrait-mounika {
-  transform: scale(1);
+  transform: scale(1.02);
   transform-origin: center top;
-  object-position: center top !important;
+  object-position: center 36% !important;
 }
 
 .doc-portrait-frame img.zoom-portrait-kishore {
@@ -4059,7 +4059,7 @@ body::before {
 }
 
 .doctor-minimal-card:hover .doc-portrait-frame img.zoom-portrait-mounika {
-  transform: scale(1.04);
+  transform: scale(1.06);
 }
 
 .doctor-minimal-card:hover .doc-portrait-frame img.zoom-portrait-kishore {
